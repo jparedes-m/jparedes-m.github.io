@@ -15,6 +15,11 @@ nav_order: 2
     <details><summary>Abstract</summary><p>This paper develops a meta-analytical framework to evaluate the relationship between agricultural support policies and greenhouse gas (GHG) emissions and proposes a Policy-Induced Emissions Risk Indicator (PIERI). We compile a novel database containing 197 emissions outcomes from 28 studies and harmonize the evidence using the Organisation for Economic Co-operation and Development (OECD) Producer Support Estimate (PSE) classification of agricultural support policies. Using mixed-effects probit models selected based on discrimination performance, calibration and model parsimony, we estimate the probability that different agricultural policy instruments are associated with increases in GHG emissions and combine these estimates with OECD PSE data covering 50 countries from 1990 to 2024. The results indicate that payments linked to outputs, inputs, and animal numbers are associated with the highest emissions risks, while environmental conditionality, policy reorientation, and payments based on non-commodity criteria are associated with lower emissions risks. The PIERI reveals substantial heterogeneity across countries and over time, with several OECD economies exhibiting declining emissions-risk trends following reforms that shifted support towards less market distorting and more environmentally conditioned instruments. The framework provides a tool for assessing the climate implications of agricultural support policy mix and identifying opportunities for policy reform.</p></details>
   </li>
   <li>
+    <a class="pub-title" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6094715">Reducing Discrimination through Perspective-Taking: Evidence from an Experiment with Real Estate Agents</a><br>
+    with W. Zanoni, L. Díaz, E. Díaz, and P. Acevedo. SSRN Working Paper, 2025. Previously circulated as <a href="https://doi.org/10.18235/0005242">IDB-WP-1517</a> (2023).
+    <details><summary>Abstract</summary><p>In an artifactual field experiment with real estate agents in Ecuador, we test whether a perspective-taking prompt, which asks agents to reflect on the extra effort migrants make to reach outcomes comparable to locals, reduces biased evaluations of Venezuelan rental applicants. The intervention raises the probability of recommending the migrant applicant by 11.4 percentage points, a 37% reduction in the baseline referral gap, with larger effects among male and independent agents and among agents who initially rated migrants less favorably, consistent with belief updating.</p></details>
+  </li>
+  <li>
     <a class="pub-title" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5068950">Gender and Discrimination in Urban Labor Markets: Evidence from a Field Experiment in Ecuador</a><br>
     with W. Zanoni and S. Duryea. SSRN Working Paper, December 2024.
     <details><summary>Abstract</summary><p>Using an artifactual field experiment with 392 recruiters evaluating observationally equivalent male and female job candidates, we uncover a significant preference for female candidates by a margin of 15%, despite equivalent productivity assessments between genders.</p></details>
@@ -23,11 +28,6 @@ nav_order: 2
     <a class="pub-title" href="https://doi.org/10.18235/0005676">Emerging Markets Bond Index Performance and Sovereign Default: The Case of Ecuador</a><br>
     with W. Zanoni, E. Díaz, L. Andrian, and J. L. Maldonado. IDB Working Paper No. IDB-WP-1569, March 2024.
     <details><summary>Abstract</summary><p>This paper delves into the dynamic impact of Ecuador's 2008 sovereign debt default on the subsequent performance of the country's bonds, specifically as measured by the Emerging Markets Bond Index (EMBI). Employing a synthetic control method, the study assesses the default's impact on Ecuador's EMBI performance, revealing a dynamically heterogeneous influence that fluctuates with evolving macroeconomic and political landscapes.</p></details>
-  </li>
-  <li>
-    <a class="pub-title" href="https://doi.org/10.18235/0005242">Nudging the Agents: Does It Reduce Discrimination Against Migrants in the House Rental Market?</a><br>
-    with W. Zanoni, L. Díaz, E. Díaz, and P. Acevedo. IDB Working Paper No. IDB-WP-1517, October 2023.
-    <details><summary>Abstract</summary><p>This study examines the impact of a behavioral intervention on reducing discrimination against Venezuelan migrants in the screening of home rental applications conducted by Ecuadorian real estate agents. Our artifactual field experiment demonstrated a meaningful increase of 33.67% in the preference for Venezuelan migrants over native applicants.</p></details>
   </li>
 </ol>
 
