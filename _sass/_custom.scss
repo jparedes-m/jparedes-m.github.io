@@ -1,0 +1,83 @@
+/*******************************************************************************
+ * Site customizations (sober, monochrome)
+ ******************************************************************************/
+
+// Monochrome accents in light and dark mode
+:root,
+html[data-theme="dark"] {
+  --global-theme-color: var(--global-text-color);
+  --global-hover-color: var(--global-text-color);
+}
+
+// Links in the text colour with a thin underline
+article a {
+  color: var(--global-text-color);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+article a:hover {
+  color: var(--global-text-color);
+  opacity: 0.65;
+}
+
+// Smaller profile photo on the right
+@media (min-width: 576px) {
+  .profile {
+    width: 22%;
+  }
+}
+
+// Contact row: small bordered icons under a thin rule
+.contact-row {
+  display: flex;
+  justify-content: center;
+  gap: 0.8rem;
+  margin-top: 2.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--global-divider-color);
+  clear: both;
+
+  a {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    padding: 0.3rem 0.5rem;
+    border: 1px solid var(--global-text-color);
+    border-radius: 4px;
+    color: var(--global-text-color);
+    font-size: 0.95rem;
+    line-height: 1;
+    text-decoration: none;
+  }
+  a:hover {
+    opacity: 0.65;
+  }
+}
+
+// Research page: bold titles, quiet abstract toggles
+.pub-section {
+  margin-top: 1.5rem;
+}
+.pub-list {
+  padding-left: 1.2rem;
+
+  li {
+    margin-bottom: 1rem;
+  }
+  .pub-title {
+    font-weight: 600;
+  }
+  details {
+    margin-top: 0.3rem;
+  }
+  summary {
+    cursor: pointer;
+    font-size: 0.85rem;
+    opacity: 0.75;
+  }
+  details p {
+    margin-top: 0.4rem;
+    font-size: 0.92rem;
+  }
+}

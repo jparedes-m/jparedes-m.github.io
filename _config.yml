@@ -5,7 +5,7 @@
 title: blank # the website title (if blank, full name will be used instead)
 first_name: Jorge
 middle_name: 
-last_name: Paredes-Murillo
+last_name: Paredes
 email: jorge.paredes@bse.eu
 contact_note: 
 description: Economist Intern | Food and Agriculture Organization 
@@ -54,7 +54,7 @@ external_services:
 # -----------------------------------------------------------------------------
 
 navbar_fixed: true
-footer_fixed: true
+footer_fixed: false
 search_enabled: false
 socials_in_search: true
 posts_in_search: true
