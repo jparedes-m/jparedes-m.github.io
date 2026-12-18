@@ -4,6 +4,8 @@ title: CV
 nav: true
 nav_order: 3
 permalink: /cv/
+_styles: >
+  .post-header { display: none; }
 ---
 
 <p id="cv-download"><a href="/assets/pdf/cv.pdf" target="_blank">Download PDF</a></p>
@@ -12,10 +14,11 @@ permalink: /cv/
   #cv-mobile { display: none; }
   #cv-mobile canvas { width: 100%; margin-bottom: 12px; box-shadow: 0 0 4px rgba(0,0,0,.2); }
   #cv-download { display: none; }
+  #cv-desktop { display: block; width: min(1200px, 94vw); height: 88vh; position: relative; left: 50%; transform: translateX(-50%); } /* wider than text column */
   @media (max-width: 768px) { #cv-desktop { display: none; } #cv-mobile { display: block; } #cv-download { display: block; } }
 </style>
 
-<iframe id="cv-desktop" src="/assets/pdf/cv.pdf" width="100%" height="800px" style="border:none;"></iframe>
+<iframe id="cv-desktop" src="/assets/pdf/cv.pdf" style="border:none;"></iframe>
 <div id="cv-mobile"></div>
 
 <script src="https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/build/pdf.min.js"></script>
