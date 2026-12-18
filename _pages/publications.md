@@ -11,11 +11,11 @@ nav_order: 2
 <ol class="pub-list">
   <li>
     <a class="pub-title" href="https://doi.org/10.4060/ce2988en">Assessing the Emissions Risks of Agricultural Support Policies: A Meta-Analytical Framework</a><br>
-    with S. Guerrero and J. Ilicic. FAO Agricultural Development Economics Working Paper No. 26-08, 2026.
+    with S. Guerrero and J. Ilicic. FAO Agricultural Development Economics Working Paper No. 26-08, December 2026.
     <details><summary>Abstract</summary><p>This paper develops a meta-analytical framework to evaluate the relationship between agricultural support policies and greenhouse gas (GHG) emissions and proposes a Policy-Induced Emissions Risk Indicator (PIERI). We compile a novel database containing 197 emissions outcomes from 28 studies and harmonize the evidence using the Organisation for Economic Co-operation and Development (OECD) Producer Support Estimate (PSE) classification of agricultural support policies. Using mixed-effects probit models selected based on discrimination performance, calibration and model parsimony, we estimate the probability that different agricultural policy instruments are associated with increases in GHG emissions and combine these estimates with OECD PSE data covering 50 countries from 1990 to 2024. The results indicate that payments linked to outputs, inputs, and animal numbers are associated with the highest emissions risks, while environmental conditionality, policy reorientation, and payments based on non-commodity criteria are associated with lower emissions risks. The PIERI reveals substantial heterogeneity across countries and over time, with several OECD economies exhibiting declining emissions-risk trends following reforms that shifted support towards less market distorting and more environmentally conditioned instruments. The framework provides a tool for assessing the climate implications of agricultural support policy mix and identifying opportunities for policy reform.</p></details>
   </li>
   <li>
-    <a class="pub-title" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5068950">Exploring Gender Discrimination: A Multi-Trial Field Experiment in Urban Ecuador</a><br>
+    <a class="pub-title" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5068950">Gender and Discrimination in Urban Labor Markets: Evidence from a Field Experiment in Ecuador</a><br>
     with W. Zanoni and S. Duryea. SSRN Working Paper, December 2024.
     <details><summary>Abstract</summary><p>Using an artifactual field experiment with 392 recruiters evaluating observationally equivalent male and female job candidates, we uncover a significant preference for female candidates by a margin of 15%, despite equivalent productivity assessments between genders.</p></details>
   </li>
@@ -26,7 +26,7 @@ nav_order: 2
   </li>
   <li>
     <a class="pub-title" href="https://doi.org/10.18235/0005242">Nudging the Agents: Does It Reduce Discrimination Against Migrants in the House Rental Market?</a><br>
-    with W. Zanoni, L. Díaz, E. Díaz, and P. Acevedo. IDB Working Paper No. IDB-WP-1517, November 2023.
+    with W. Zanoni, L. Díaz, E. Díaz, and P. Acevedo. IDB Working Paper No. IDB-WP-1517, October 2023.
     <details><summary>Abstract</summary><p>This study examines the impact of a behavioral intervention on reducing discrimination against Venezuelan migrants in the screening of home rental applications conducted by Ecuadorian real estate agents. Our artifactual field experiment demonstrated a meaningful increase of 33.67% in the preference for Venezuelan migrants over native applicants.</p></details>
   </li>
 </ol>
